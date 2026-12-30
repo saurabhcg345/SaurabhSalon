@@ -1,0 +1,12 @@
+.qa/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+*.pfx
+*credentials*
+node_modules/
+reports/
+test-results/
+.venv/

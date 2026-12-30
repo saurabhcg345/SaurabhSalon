@@ -1,0 +1,482 @@
+[
+  {
+    "id": "P1",
+    "category": "Hair Studio",
+    "tier": "Essential",
+    "name": "Hair Studio Essential",
+    "ids": [
+      "S1",
+      "S3"
+    ],
+    "total": 1200,
+    "price": 1080,
+    "savings": 120,
+    "duration": 75,
+    "inclusions": [
+      "Classic haircut",
+      "Wash & blow-dry"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 2,
+    "max": 1
+  },
+  {
+    "id": "P2",
+    "category": "Hair Studio",
+    "tier": "Premium",
+    "name": "Hair Studio Premium",
+    "ids": [
+      "S1",
+      "S3",
+      "S9"
+    ],
+    "total": 2050,
+    "price": 1784,
+    "savings": 266,
+    "duration": 110,
+    "inclusions": [
+      "Classic haircut",
+      "Wash & blow-dry",
+      "Deep conditioning"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 2,
+    "max": 1
+  },
+  {
+    "id": "P3",
+    "category": "Hair Studio",
+    "tier": "Signature",
+    "name": "Hair Studio Signature",
+    "ids": [
+      "S1",
+      "S3",
+      "S9",
+      "S8"
+    ],
+    "total": 3500,
+    "price": 2940,
+    "savings": 560,
+    "duration": 170,
+    "inclusions": [
+      "Classic haircut",
+      "Wash & blow-dry",
+      "Deep conditioning",
+      "Hair spa"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 2,
+    "max": 1
+  },
+  {
+    "id": "P4",
+    "category": "Hair Studio",
+    "tier": "Luxury",
+    "name": "Hair Studio Luxury",
+    "ids": [
+      "S1",
+      "S3",
+      "S9",
+      "S8",
+      "S10"
+    ],
+    "total": 5100,
+    "price": 4131,
+    "savings": 969,
+    "duration": 245,
+    "inclusions": [
+      "Classic haircut",
+      "Wash & blow-dry",
+      "Deep conditioning",
+      "Hair spa",
+      "Occasion styling"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 2,
+    "max": 1
+  },
+  {
+    "id": "P5",
+    "category": "Skin & Beauty",
+    "tier": "Essential",
+    "name": "Skin & Beauty Essential",
+    "ids": [
+      "S17",
+      "S18"
+    ],
+    "total": 750,
+    "price": 675,
+    "savings": 75,
+    "duration": 40,
+    "inclusions": [
+      "Face cleanup",
+      "Eyebrow threading"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 5,
+    "max": 1
+  },
+  {
+    "id": "P6",
+    "category": "Skin & Beauty",
+    "tier": "Premium",
+    "name": "Skin & Beauty Premium",
+    "ids": [
+      "S17",
+      "S18",
+      "S19"
+    ],
+    "total": 850,
+    "price": 740,
+    "savings": 110,
+    "duration": 50,
+    "inclusions": [
+      "Face cleanup",
+      "Eyebrow threading",
+      "Upper lip threading"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 5,
+    "max": 1
+  },
+  {
+    "id": "P7",
+    "category": "Skin & Beauty",
+    "tier": "Signature",
+    "name": "Skin & Beauty Signature",
+    "ids": [
+      "S17",
+      "S18",
+      "S19",
+      "S20"
+    ],
+    "total": 1300,
+    "price": 1092,
+    "savings": 208,
+    "duration": 75,
+    "inclusions": [
+      "Face cleanup",
+      "Eyebrow threading",
+      "Upper lip threading",
+      "Half-arm waxing"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 5,
+    "max": 1
+  },
+  {
+    "id": "P8",
+    "category": "Skin & Beauty",
+    "tier": "Luxury",
+    "name": "Skin & Beauty Luxury",
+    "ids": [
+      "S17",
+      "S18",
+      "S19",
+      "S20",
+      "S21"
+    ],
+    "total": 3500,
+    "price": 2835,
+    "savings": 665,
+    "duration": 135,
+    "inclusions": [
+      "Face cleanup",
+      "Eyebrow threading",
+      "Upper lip threading",
+      "Half-arm waxing",
+      "Occasion makeup"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 5,
+    "max": 1
+  },
+  {
+    "id": "P9",
+    "category": "Nail Studio",
+    "tier": "Essential",
+    "name": "Nail Studio Essential",
+    "ids": [
+      "S25",
+      "S26"
+    ],
+    "total": 1450,
+    "price": 1305,
+    "savings": 145,
+    "duration": 85,
+    "inclusions": [
+      "Classic manicure",
+      "Classic pedicure"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 9,
+    "max": 1
+  },
+  {
+    "id": "P10",
+    "category": "Nail Studio",
+    "tier": "Premium",
+    "name": "Nail Studio Premium",
+    "ids": [
+      "S25",
+      "S26",
+      "S31"
+    ],
+    "total": 1900,
+    "price": 1653,
+    "savings": 247,
+    "duration": 110,
+    "inclusions": [
+      "Classic manicure",
+      "Classic pedicure",
+      "Minimal nail art"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 9,
+    "max": 1
+  },
+  {
+    "id": "P11",
+    "category": "Nail Studio",
+    "tier": "Signature",
+    "name": "Nail Studio Signature",
+    "ids": [
+      "S25",
+      "S26",
+      "S31",
+      "S29"
+    ],
+    "total": 3000,
+    "price": 2520,
+    "savings": 480,
+    "duration": 155,
+    "inclusions": [
+      "Classic manicure",
+      "Classic pedicure",
+      "Minimal nail art",
+      "Gel polish"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 9,
+    "max": 1
+  },
+  {
+    "id": "P12",
+    "category": "Nail Studio",
+    "tier": "Luxury",
+    "name": "Nail Studio Luxury",
+    "ids": [
+      "S25",
+      "S26",
+      "S31",
+      "S29",
+      "S36"
+    ],
+    "total": 3200,
+    "price": 2592,
+    "savings": 608,
+    "duration": 170,
+    "inclusions": [
+      "Classic manicure",
+      "Classic pedicure",
+      "Minimal nail art",
+      "Gel polish",
+      "Nail consultation"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 9,
+    "max": 1
+  },
+  {
+    "id": "P13",
+    "category": "Men’s Grooming",
+    "tier": "Essential",
+    "name": "Men’s Grooming Essential",
+    "ids": [
+      "S37",
+      "S39"
+    ],
+    "total": 750,
+    "price": 675,
+    "savings": 75,
+    "duration": 55,
+    "inclusions": [
+      "Men’s classic haircut",
+      "Beard trim"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 13,
+    "max": 1
+  },
+  {
+    "id": "P14",
+    "category": "Men’s Grooming",
+    "tier": "Premium",
+    "name": "Men’s Grooming Premium",
+    "ids": [
+      "S37",
+      "S39",
+      "S45"
+    ],
+    "total": 1250,
+    "price": 1088,
+    "savings": 162,
+    "duration": 85,
+    "inclusions": [
+      "Men’s classic haircut",
+      "Beard trim",
+      "Head massage"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 13,
+    "max": 1
+  },
+  {
+    "id": "P15",
+    "category": "Men’s Grooming",
+    "tier": "Signature",
+    "name": "Men’s Grooming Signature",
+    "ids": [
+      "S37",
+      "S39",
+      "S45",
+      "S44"
+    ],
+    "total": 2150,
+    "price": 1806,
+    "savings": 344,
+    "duration": 130,
+    "inclusions": [
+      "Men’s classic haircut",
+      "Beard trim",
+      "Head massage",
+      "Grooming facial"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 13,
+    "max": 1
+  },
+  {
+    "id": "P16",
+    "category": "Men’s Grooming",
+    "tier": "Luxury",
+    "name": "Men’s Grooming Luxury",
+    "ids": [
+      "S37",
+      "S39",
+      "S45",
+      "S44",
+      "S42"
+    ],
+    "total": 2550,
+    "price": 2066,
+    "savings": 484,
+    "duration": 155,
+    "inclusions": [
+      "Men’s classic haircut",
+      "Beard trim",
+      "Head massage",
+      "Grooming facial",
+      "Wash & style"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 13,
+    "max": 1
+  },
+  {
+    "id": "P17",
+    "category": "Bridal Studio",
+    "tier": "Essential",
+    "name": "Bridal Studio Essential",
+    "ids": [
+      "S49",
+      "S50"
+    ],
+    "total": 16500,
+    "price": 14850,
+    "savings": 1650,
+    "duration": 240,
+    "inclusions": [
+      "Bridal makeup",
+      "Bridal hairstyling"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 17,
+    "max": 1
+  },
+  {
+    "id": "P18",
+    "category": "Bridal Studio",
+    "tier": "Premium",
+    "name": "Bridal Studio Premium",
+    "ids": [
+      "S49",
+      "S50",
+      "S56"
+    ],
+    "total": 18300,
+    "price": 15921,
+    "savings": 2379,
+    "duration": 280,
+    "inclusions": [
+      "Bridal makeup",
+      "Bridal hairstyling",
+      "Bridal draping"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 17,
+    "max": 1
+  },
+  {
+    "id": "P19",
+    "category": "Bridal Studio",
+    "tier": "Signature",
+    "name": "Bridal Studio Signature",
+    "ids": [
+      "S49",
+      "S50",
+      "S56",
+      "S60"
+    ],
+    "total": 20500,
+    "price": 17220,
+    "savings": 3280,
+    "duration": 360,
+    "inclusions": [
+      "Bridal makeup",
+      "Bridal hairstyling",
+      "Bridal draping",
+      "Bridal nail styling"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 17,
+    "max": 1
+  },
+  {
+    "id": "P20",
+    "category": "Bridal Studio",
+    "tier": "Luxury",
+    "name": "Bridal Studio Luxury",
+    "ids": [
+      "S49",
+      "S50",
+      "S56",
+      "S60",
+      "S55"
+    ],
+    "total": 23500,
+    "price": 19035,
+    "savings": 4465,
+    "duration": 435,
+    "inclusions": [
+      "Bridal makeup",
+      "Bridal hairstyling",
+      "Bridal draping",
+      "Bridal nail styling",
+      "Bridal trial"
+    ],
+    "exclusions": "No extras, substitutions or member discounts.",
+    "image": 17,
+    "max": 1
+  }
+]

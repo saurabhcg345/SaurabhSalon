@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Silver",
+    "fee": 499,
+    "months": 3,
+    "categories": [
+      "Hair Studio",
+      "Skin & Beauty",
+      "Nail Studio"
+    ],
+    "discount": 5,
+    "benefits": "Personal style review and member rate",
+    "restrictions": "One visitor per term",
+    "exclusions": "Packages and extras excluded"
+  },
+  {
+    "name": "Gold",
+    "fee": 1299,
+    "months": 6,
+    "categories": [
+      "Hair Studio",
+      "Skin & Beauty",
+      "Nail Studio",
+      "Men’s Grooming"
+    ],
+    "discount": 10,
+    "benefits": "Personal style review and member rate",
+    "restrictions": "One visitor per term",
+    "exclusions": "Packages and extras excluded"
+  },
+  {
+    "name": "Platinum",
+    "fee": 2999,
+    "months": 12,
+    "categories": [
+      "Hair Studio",
+      "Skin & Beauty",
+      "Nail Studio",
+      "Men’s Grooming",
+      "Bridal Studio"
+    ],
+    "discount": 15,
+    "benefits": "Personal style review and member rate",
+    "restrictions": "One visitor per term",
+    "exclusions": "Packages and extras excluded"
+  }
+]

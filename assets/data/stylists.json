@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Mira Rao",
+    "specialty": "Hair styling",
+    "bio": "Mira builds airy layers around natural movement.",
+    "image": 25,
+    "categories": [
+      "Hair Studio"
+    ]
+  },
+  {
+    "name": "Anya Das",
+    "specialty": "Hair colouring",
+    "bio": "Anya blends warm tones for subtle dimension.",
+    "image": 26,
+    "categories": [
+      "Hair Studio"
+    ]
+  },
+  {
+    "name": "Riya Kale",
+    "specialty": "Makeup",
+    "bio": "Riya pairs sheer bases with expressive eyes.",
+    "image": 27,
+    "categories": [
+      "Skin & Beauty"
+    ]
+  },
+  {
+    "name": "Neha Jain",
+    "specialty": "Nail artistry",
+    "bio": "Neha paints miniature floral details.",
+    "image": 28,
+    "categories": [
+      "Nail Studio"
+    ]
+  },
+  {
+    "name": "Arun Shah",
+    "specialty": "Men’s grooming",
+    "bio": "Arun specialises in softly blended fades.",
+    "image": 29,
+    "categories": [
+      "Men’s Grooming"
+    ]
+  },
+  {
+    "name": "Dev Roy",
+    "specialty": "Bridal styling",
+    "bio": "Dev coordinates modern looks with traditional accessories.",
+    "image": 30,
+    "categories": [
+      "Bridal Studio"
+    ]
+  }
+]

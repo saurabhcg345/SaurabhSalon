@@ -1,0 +1,1503 @@
+[
+  {
+    "id": "S1",
+    "name": "Classic haircut",
+    "short": "A clean outline tailored to your parting",
+    "category": "Hair Studio",
+    "price": 650,
+    "duration": 40,
+    "image": 2,
+    "featured": true,
+    "audience": "Everyone",
+    "description": "A clean outline tailored to your parting. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Classic haircut",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S2",
+    "name": "Layered haircut",
+    "short": "Soft layers for movement and volume",
+    "category": "Hair Studio",
+    "price": 950,
+    "duration": 60,
+    "image": 1,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Soft layers for movement and volume. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Layered haircut",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S3",
+    "name": "Wash & blow-dry",
+    "short": "A polished finish with a round brush",
+    "category": "Hair Studio",
+    "price": 550,
+    "duration": 35,
+    "image": 3,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A polished finish with a round brush. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Wash & blow-dry",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S4",
+    "name": "Sleek styling",
+    "short": "Smooth lengths and flyaway finishing",
+    "category": "Hair Studio",
+    "price": 750,
+    "duration": 45,
+    "image": 16,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Smooth lengths and flyaway finishing. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Sleek styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S5",
+    "name": "Global hair colour",
+    "short": "A single shade from roots to ends",
+    "category": "Hair Studio",
+    "price": 3200,
+    "duration": 120,
+    "image": 45,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A single shade from roots to ends. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Global hair colour",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S6",
+    "name": "Highlights",
+    "short": "Fine foil sections around the face",
+    "category": "Hair Studio",
+    "price": 2600,
+    "duration": 100,
+    "image": 46,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Fine foil sections around the face. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Highlights",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S7",
+    "name": "Balayage",
+    "short": "Hand-painted ribbons of colour",
+    "category": "Hair Studio",
+    "price": 4500,
+    "duration": 150,
+    "image": 1,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Hand-painted ribbons of colour. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Balayage",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S8",
+    "name": "Hair spa",
+    "short": "A relaxing wash and mask ritual",
+    "category": "Hair Studio",
+    "price": 1450,
+    "duration": 60,
+    "image": 47,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A relaxing wash and mask ritual. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Hair spa",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S9",
+    "name": "Deep conditioning",
+    "short": "A rich rinse-out conditioning mask",
+    "category": "Hair Studio",
+    "price": 850,
+    "duration": 35,
+    "image": 47,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A rich rinse-out conditioning mask. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Deep conditioning",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S10",
+    "name": "Occasion styling",
+    "short": "Pinned waves or a textured braid",
+    "category": "Hair Studio",
+    "price": 1600,
+    "duration": 75,
+    "image": 48,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Pinned waves or a textured braid. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Occasion styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S11",
+    "name": "Curl styling",
+    "short": "Diffused curls with a soft finish",
+    "category": "Hair Studio",
+    "price": 900,
+    "duration": 45,
+    "image": 4,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Diffused curls with a soft finish. Discuss length, texture and everyday upkeep with your stylist.",
+    "inclusions": [
+      "Preference review",
+      "Curl styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S12",
+    "name": "Hair consultation",
+    "short": "Discuss texture and cut references",
+    "category": "Hair Studio",
+    "price": 250,
+    "duration": 20,
+    "image": 24,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Discuss texture and cut references. Bring inspiration photos and leave with a suggested service list.",
+    "inclusions": [
+      "Preference review",
+      "Hair consultation",
+      "Personal plan"
+    ],
+    "addons": [
+      {
+        "name": "Extended discussion",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 1
+  },
+  {
+    "id": "S13",
+    "name": "Hydrating facial",
+    "short": "A refreshing mask and gentle massage",
+    "category": "Skin & Beauty",
+    "price": 1350,
+    "duration": 55,
+    "image": 5,
+    "featured": true,
+    "audience": "Everyone",
+    "description": "A refreshing mask and gentle massage. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Hydrating facial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S14",
+    "name": "Classic facial",
+    "short": "A simple cleanse and cream ritual",
+    "category": "Skin & Beauty",
+    "price": 950,
+    "duration": 45,
+    "image": 52,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A simple cleanse and cream ritual. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Classic facial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S15",
+    "name": "Cleansing facial",
+    "short": "A double cleanse and warm towel finish",
+    "category": "Skin & Beauty",
+    "price": 1050,
+    "duration": 45,
+    "image": 8,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A double cleanse and warm towel finish. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Cleansing facial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S16",
+    "name": "Relaxation facial",
+    "short": "Slow massage with a cooling mask",
+    "category": "Skin & Beauty",
+    "price": 1550,
+    "duration": 60,
+    "image": 5,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Slow massage with a cooling mask. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Relaxation facial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S17",
+    "name": "Face cleanup",
+    "short": "A quick cleanse and toner refresh",
+    "category": "Skin & Beauty",
+    "price": 600,
+    "duration": 25,
+    "image": 49,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A quick cleanse and toner refresh. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Face cleanup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S18",
+    "name": "Eyebrow threading",
+    "short": "Brow shaping with cotton thread",
+    "category": "Skin & Beauty",
+    "price": 150,
+    "duration": 15,
+    "image": 7,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Brow shaping with cotton thread. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Eyebrow threading",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S19",
+    "name": "Upper lip threading",
+    "short": "Precise thread work above the lip",
+    "category": "Skin & Beauty",
+    "price": 100,
+    "duration": 10,
+    "image": 7,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Precise thread work above the lip. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Upper lip threading",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S20",
+    "name": "Half-arm waxing",
+    "short": "Wax application from wrist to elbow",
+    "category": "Skin & Beauty",
+    "price": 450,
+    "duration": 25,
+    "image": 50,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Wax application from wrist to elbow. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Half-arm waxing",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S21",
+    "name": "Occasion makeup",
+    "short": "Soft definition for daytime events",
+    "category": "Skin & Beauty",
+    "price": 2200,
+    "duration": 60,
+    "image": 6,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Soft definition for daytime events. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Occasion makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S22",
+    "name": "Party makeup",
+    "short": "Bold eyes and long-wear lip colour",
+    "category": "Skin & Beauty",
+    "price": 2700,
+    "duration": 75,
+    "image": 51,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Bold eyes and long-wear lip colour. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Party makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S23",
+    "name": "Beauty consultation",
+    "short": "Plan colours and textures for your look",
+    "category": "Skin & Beauty",
+    "price": 250,
+    "duration": 20,
+    "image": 49,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Plan colours and textures for your look. Bring inspiration photos and leave with a suggested service list.",
+    "inclusions": [
+      "Preference review",
+      "Beauty consultation",
+      "Personal plan"
+    ],
+    "addons": [
+      {
+        "name": "Extended discussion",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 1
+  },
+  {
+    "id": "S24",
+    "name": "Express beauty session",
+    "short": "A light base with blush and gloss",
+    "category": "Skin & Beauty",
+    "price": 850,
+    "duration": 30,
+    "image": 6,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A light base with blush and gloss. Choose your preferred products and finish with the artist.",
+    "inclusions": [
+      "Preference review",
+      "Express beauty session",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S25",
+    "name": "Classic manicure",
+    "short": "File and polish with hand cream",
+    "category": "Nail Studio",
+    "price": 650,
+    "duration": 40,
+    "image": 9,
+    "featured": true,
+    "audience": "Everyone",
+    "description": "File and polish with hand cream. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Classic manicure",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S26",
+    "name": "Classic pedicure",
+    "short": "Foot soak and tidy polish",
+    "category": "Nail Studio",
+    "price": 800,
+    "duration": 45,
+    "image": 10,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Foot soak and tidy polish. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Classic pedicure",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S27",
+    "name": "Spa manicure",
+    "short": "A hand soak and scented massage",
+    "category": "Nail Studio",
+    "price": 950,
+    "duration": 50,
+    "image": 56,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A hand soak and scented massage. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Spa manicure",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S28",
+    "name": "Spa pedicure",
+    "short": "A foot scrub and relaxing massage",
+    "category": "Nail Studio",
+    "price": 1200,
+    "duration": 60,
+    "image": 10,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A foot scrub and relaxing massage. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Spa pedicure",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S29",
+    "name": "Gel polish",
+    "short": "Glossy cured colour on natural nails",
+    "category": "Nail Studio",
+    "price": 1100,
+    "duration": 45,
+    "image": 54,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Glossy cured colour on natural nails. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Gel polish",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S30",
+    "name": "French manicure",
+    "short": "A sheer base and precise white tips",
+    "category": "Nail Studio",
+    "price": 900,
+    "duration": 45,
+    "image": 11,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "A sheer base and precise white tips. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "French manicure",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S31",
+    "name": "Minimal nail art",
+    "short": "Fine line accents on two nails",
+    "category": "Nail Studio",
+    "price": 450,
+    "duration": 25,
+    "image": 12,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Fine line accents on two nails. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Minimal nail art",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S32",
+    "name": "Premium nail art",
+    "short": "Detailed motifs on ten nails",
+    "category": "Nail Studio",
+    "price": 1500,
+    "duration": 75,
+    "image": 12,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Detailed motifs on ten nails. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Premium nail art",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S33",
+    "name": "Nail extensions",
+    "short": "Shaped tips in your preferred length",
+    "category": "Nail Studio",
+    "price": 2400,
+    "duration": 100,
+    "image": 9,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Shaped tips in your preferred length. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Nail extensions",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S34",
+    "name": "Extension removal",
+    "short": "Careful removal and a light buff",
+    "category": "Nail Studio",
+    "price": 700,
+    "duration": 40,
+    "image": 53,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Careful removal and a light buff. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Extension removal",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S35",
+    "name": "Nail shaping",
+    "short": "Choose rounded or squared edges",
+    "category": "Nail Studio",
+    "price": 300,
+    "duration": 20,
+    "image": 53,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Choose rounded or squared edges. Review shape, colour and care preferences at the nail desk.",
+    "inclusions": [
+      "Preference review",
+      "Nail shaping",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S36",
+    "name": "Nail consultation",
+    "short": "Match a palette to your occasion",
+    "category": "Nail Studio",
+    "price": 200,
+    "duration": 15,
+    "image": 54,
+    "featured": false,
+    "audience": "Everyone",
+    "description": "Match a palette to your occasion. Bring inspiration photos and leave with a suggested service list.",
+    "inclusions": [
+      "Preference review",
+      "Nail consultation",
+      "Personal plan"
+    ],
+    "addons": [
+      {
+        "name": "Extended discussion",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 1
+  },
+  {
+    "id": "S37",
+    "name": "Men’s classic haircut",
+    "short": "A neat taper and scissor finish",
+    "category": "Men’s Grooming",
+    "price": 450,
+    "duration": 35,
+    "image": 13,
+    "featured": true,
+    "audience": "Men",
+    "description": "A neat taper and scissor finish. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Men’s classic haircut",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S38",
+    "name": "Premium haircut",
+    "short": "Precision fade with a styled finish",
+    "category": "Men’s Grooming",
+    "price": 750,
+    "duration": 50,
+    "image": 58,
+    "featured": false,
+    "audience": "Men",
+    "description": "Precision fade with a styled finish. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Premium haircut",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S39",
+    "name": "Beard trim",
+    "short": "Even length and clean edges",
+    "category": "Men’s Grooming",
+    "price": 300,
+    "duration": 20,
+    "image": 14,
+    "featured": false,
+    "audience": "Men",
+    "description": "Even length and clean edges. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Beard trim",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S40",
+    "name": "Beard styling",
+    "short": "Sculpted lines and a balm finish",
+    "category": "Men’s Grooming",
+    "price": 450,
+    "duration": 30,
+    "image": 14,
+    "featured": false,
+    "audience": "Men",
+    "description": "Sculpted lines and a balm finish. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Beard styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S41",
+    "name": "Traditional shave",
+    "short": "Warm lather and a close shave",
+    "category": "Men’s Grooming",
+    "price": 350,
+    "duration": 25,
+    "image": 15,
+    "featured": false,
+    "audience": "Men",
+    "description": "Warm lather and a close shave. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Traditional shave",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S42",
+    "name": "Wash & style",
+    "short": "A fresh shampoo and textured hold",
+    "category": "Men’s Grooming",
+    "price": 400,
+    "duration": 25,
+    "image": 16,
+    "featured": false,
+    "audience": "Men",
+    "description": "A fresh shampoo and textured hold. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Wash & style",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S43",
+    "name": "Men’s colour",
+    "short": "Single-tone coverage for short hair",
+    "category": "Men’s Grooming",
+    "price": 1600,
+    "duration": 75,
+    "image": 45,
+    "featured": false,
+    "audience": "Men",
+    "description": "Single-tone coverage for short hair. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Men’s colour",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S44",
+    "name": "Grooming facial",
+    "short": "A cleanse and cooling towel ritual",
+    "category": "Men’s Grooming",
+    "price": 900,
+    "duration": 45,
+    "image": 49,
+    "featured": false,
+    "audience": "Men",
+    "description": "A cleanse and cooling towel ritual. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Grooming facial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S45",
+    "name": "Head massage",
+    "short": "Relaxing fingertip massage",
+    "category": "Men’s Grooming",
+    "price": 500,
+    "duration": 30,
+    "image": 57,
+    "featured": false,
+    "audience": "Men",
+    "description": "Relaxing fingertip massage. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Head massage",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S46",
+    "name": "Men’s hair spa",
+    "short": "A conditioning wrap for short hair",
+    "category": "Men’s Grooming",
+    "price": 950,
+    "duration": 50,
+    "image": 47,
+    "featured": false,
+    "audience": "Men",
+    "description": "A conditioning wrap for short hair. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Men’s hair spa",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S47",
+    "name": "Occasion grooming",
+    "short": "Camera-ready hair and beard styling",
+    "category": "Men’s Grooming",
+    "price": 1200,
+    "duration": 60,
+    "image": 59,
+    "featured": false,
+    "audience": "Men",
+    "description": "Camera-ready hair and beard styling. Agree on contours and finishing products before styling.",
+    "inclusions": [
+      "Preference review",
+      "Occasion grooming",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S48",
+    "name": "Grooming consultation",
+    "short": "Explore beard shapes and cuts",
+    "category": "Men’s Grooming",
+    "price": 200,
+    "duration": 15,
+    "image": 58,
+    "featured": false,
+    "audience": "Men",
+    "description": "Explore beard shapes and cuts. Bring inspiration photos and leave with a suggested service list.",
+    "inclusions": [
+      "Preference review",
+      "Grooming consultation",
+      "Personal plan"
+    ],
+    "addons": [
+      {
+        "name": "Extended discussion",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 1
+  },
+  {
+    "id": "S49",
+    "name": "Bridal makeup",
+    "short": "A personalised wedding look with defined eyes",
+    "category": "Bridal Studio",
+    "price": 12000,
+    "duration": 150,
+    "image": 17,
+    "featured": true,
+    "audience": "Women",
+    "description": "A personalised wedding look with defined eyes. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridal makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S50",
+    "name": "Bridal hairstyling",
+    "short": "An elaborate bun with accessory placement",
+    "category": "Bridal Studio",
+    "price": 4500,
+    "duration": 90,
+    "image": 18,
+    "featured": false,
+    "audience": "Women",
+    "description": "An elaborate bun with accessory placement. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridal hairstyling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S51",
+    "name": "Engagement makeup",
+    "short": "Radiant colour and softly lined eyes",
+    "category": "Bridal Studio",
+    "price": 6500,
+    "duration": 100,
+    "image": 19,
+    "featured": false,
+    "audience": "Women",
+    "description": "Radiant colour and softly lined eyes. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Engagement makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S52",
+    "name": "Reception makeup",
+    "short": "Evening definition and satin lips",
+    "category": "Bridal Studio",
+    "price": 8500,
+    "duration": 120,
+    "image": 17,
+    "featured": false,
+    "audience": "Women",
+    "description": "Evening definition and satin lips. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Reception makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S53",
+    "name": "Mehendi styling",
+    "short": "Playful braids and floral accents",
+    "category": "Bridal Studio",
+    "price": 3200,
+    "duration": 75,
+    "image": 60,
+    "featured": false,
+    "audience": "Women",
+    "description": "Playful braids and floral accents. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Mehendi styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S54",
+    "name": "Sangeet styling",
+    "short": "Dance-ready pinned waves",
+    "category": "Bridal Studio",
+    "price": 3800,
+    "duration": 90,
+    "image": 48,
+    "featured": false,
+    "audience": "Women",
+    "description": "Dance-ready pinned waves. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Sangeet styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S55",
+    "name": "Bridal trial",
+    "short": "Preview your chosen colour story",
+    "category": "Bridal Studio",
+    "price": 3000,
+    "duration": 75,
+    "image": 6,
+    "featured": false,
+    "audience": "Women",
+    "description": "Preview your chosen colour story. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridal trial",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S56",
+    "name": "Bridal draping",
+    "short": "Pleats and pinning for one outfit",
+    "category": "Bridal Studio",
+    "price": 1800,
+    "duration": 40,
+    "image": 19,
+    "featured": false,
+    "audience": "Women",
+    "description": "Pleats and pinning for one outfit. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridal draping",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S57",
+    "name": "Bridesmaid makeup",
+    "short": "Coordinated makeup for one attendant",
+    "category": "Bridal Studio",
+    "price": 3500,
+    "duration": 65,
+    "image": 51,
+    "featured": false,
+    "audience": "Women",
+    "description": "Coordinated makeup for one attendant. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridesmaid makeup",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S58",
+    "name": "Groom styling",
+    "short": "Hair setting and subtle makeup",
+    "category": "Bridal Studio",
+    "price": 2800,
+    "duration": 60,
+    "image": 20,
+    "featured": false,
+    "audience": "Men",
+    "description": "Hair setting and subtle makeup. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Groom styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  },
+  {
+    "id": "S59",
+    "name": "Pre-wedding consultation",
+    "short": "Map out looks for each celebration",
+    "category": "Bridal Studio",
+    "price": 700,
+    "duration": 35,
+    "image": 31,
+    "featured": false,
+    "audience": "Women",
+    "description": "Map out looks for each celebration. Bring inspiration photos and leave with a suggested service list.",
+    "inclusions": [
+      "Preference review",
+      "Pre-wedding consultation",
+      "Personal plan"
+    ],
+    "addons": [
+      {
+        "name": "Extended discussion",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 1
+  },
+  {
+    "id": "S60",
+    "name": "Bridal nail styling",
+    "short": "Fine metallic accents and wedding motifs",
+    "category": "Bridal Studio",
+    "price": 2200,
+    "duration": 80,
+    "image": 12,
+    "featured": false,
+    "audience": "Women",
+    "description": "Fine metallic accents and wedding motifs. Bring outfit references to coordinate your wedding palette.",
+    "inclusions": [
+      "Preference review",
+      "Bridal nail styling",
+      "Care tips"
+    ],
+    "addons": [
+      {
+        "name": "Extra finishing time",
+        "price": 150,
+        "duration": 10
+      }
+    ],
+    "max": 5
+  }
+]
+
